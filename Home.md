@@ -1,6 +1,6 @@
 ```mermaid
 flowchart TD
-  I1[StandardizedUnexpectedEarningsAlgorithm.Initialize()] --> U1[AddUniverseSelection(TopStandardizedUnexpectedEarningsUniverseSelectionModel)]
+  I1[StandardizedUnexpectedEarningsAlgorithm.Initialize] --> U1[AddUniverseSelection(TopStandardizedUnexpectedEarningsUniverseSelectionModel)]
   I1 --> A1[AddAlpha(MonthlyLongAlphaModel)]
   I1 --> P1[AddPortfolioConstruction(EqualWeightingPortfolioConstructionModel)]
   I1 --> R1[AddRiskManagement(NullRiskManagementModel)]
