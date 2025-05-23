@@ -20,4 +20,3 @@ flowchart TD
   EX1 --> O1[algorithm.MarketOrder(...)]
 
   D1 -->|if rebalance flag| S2[Reset rebalance flag in OnData]
-```
