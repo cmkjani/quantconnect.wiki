@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     subgraph Init["Algorithm Initialization"]
         I1[StandardizedUnexpectedEarningsAlgorithm.Initialize()] 
@@ -37,3 +38,4 @@ flowchart TD
 
     style Init fill:#f9f,stroke:#333,stroke-width:1px
     style DataLoop fill:#ff9,stroke:#333,stroke-width:1px
+```
