@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A["StandardizedUnexpectedEarningsAlgorithm.Initialize()"] --> B["AddUniverseSelection(TopStandardizedUnexpectedEarningsUniverseSelectionModel)"]
     A --> C["AddAlpha(MonthlyLongAlphaModel)"]
